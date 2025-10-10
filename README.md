@@ -3,7 +3,7 @@ Sistema de Biblioteca
 // PRÁTICA: SISTEMA DE BIBLIOTECA - PARTE 1
 //
 // OBJETIVO DESTA PARTE:
-// Implementar o cadastro e alista de livros usando um array estático.
+// Implementar o cadastro e a lista de livros usando um array estático.
 // foco em structs, entrada/saída de dados e organização básica.
 //
 //
