@@ -1,14 +1,41 @@
-Sistema de Biblioteca
-//=====================================================
+# Sistema de Biblioteca 📚
 // PRÁTICA: SISTEMA DE BIBLIOTECA - PARTE 1
-//
-// OBJETIVO DESTA PARTE:
+
+## 🎯 Objetivo
+Criar um sistema simples em C para cadastro, listagem e busca de livros, utilizando arrays estáticos e estruturas (structs).
 // Implementar o cadastro e a lista de livros usando um array estático.
 // foco em structs, entrada/saída de dados e organização básica.
-//
-//
-// =====================================================
+// Implementar o cadastro e a lista de livros usando um array estático.
+// foco em structs, entrada/saída de dados e organização básica.
 
+## 🧩 Funcionalidades
+- Cadastrar novo livro (nome, autor, editora, edição)  
+- Listar todos os livros cadastrados  
+- Buscar livro por título
+
+  ## ⚙️ Como Compilar e Executar
+
+```bash
+gcc biblioteca.c -o biblioteca
+./biblioteca
+
+##📝 Limitações / Observações
+
+Uso de array estático: limite fixo de livros
+
+Sem persistência (os dados não são salvos entre execuções)
+
+Interface de terminal (texto puro)
+
+##🛠 Tecnologias / Ambiente
+
+Linguagem: C
+
+Compilador: GCC (ou outro compatível)
+
+Testado em: Linux / macOS / (ou o que você usou)
+
+## 🗂️ Estrutura do Projeto
 #include <stdio.h>
 #include <stdlib.h>//
 #include <string.h> // para strcspn()
